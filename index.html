@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dear Us — A Private Journal &amp; Love Letters</title>
+  <meta name="description" content="A warm, private couples journal for love letters, shared milestones, film memories, and quiet promises." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle tactile paper grain overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Top Editorial Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Dear Us home">
+        <span class="brand-seal" aria-hidden="true"></span>
+        <span class="brand-wordmark">Dear Us</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#letters" class="nav-link">Letters</a>
+        <a href="#timeline" class="nav-link">Timeline</a>
+        <a href="#memories" class="nav-link">Memories</a>
+        <a href="#promises" class="nav-link">Promises</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="open-settings-btn" type="button" title="Journal settings & backup" aria-label="Open journal settings">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.41 1.09H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+        <button class="btn btn-primary btn-sm" id="hero-write-btn-nav" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+          <span>Write a Letter</span>
+        </button>
+        <button class="mobile-menu-btn icon-btn" id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <span id="couple-eyebrow">Clara &amp; Julian &middot; Est. October 2023</span>
+          </div>
+
+          <h1 class="hero-title">Dear <em>Us.</em></h1>
+
+          <p class="hero-tagline" id="hero-tagline">
+            A quiet, linen-bound place on the internet for the letters we write, the mornings we want to remember, and the days we are still counting down to.
+          </p>
+
+          <!-- Live Relationship Counter -->
+          <div class="together-card" aria-label="Time together counter">
+            <div class="together-card-top">
+              <span class="together-label">Together for</span>
+              <span class="next-anniv-pill" id="next-anniv-pill">Next anniversary in — days</span>
+            </div>
+            <div class="counter-grid" id="together-counter">
+              <div class="counter-unit">
+                <span class="counter-num" id="cnt-years">0</span>
+                <span class="counter-lbl">Years</span>
+              </div>
+              <div class="counter-unit">
+                <span class="counter-num" id="cnt-months">0</span>
+                <span class="counter-lbl">Months</span>
+              </div>
+              <div class="counter-unit">
+                <span class="counter-num" id="cnt-days">0</span>
+                <span class="counter-lbl">Days</span>
+              </div>
+              <div class="counter-unit">
+                <span class="counter-num" id="cnt-hours">00</span>
+                <span class="counter-lbl">Hours</span>
+              </div>
+              <div class="counter-unit">
+                <span class="counter-num" id="cnt-mins">00</span>
+                <span class="counter-lbl">Mins</span>
+              </div>
+              <div class="counter-unit">
+                <span class="counter-num" id="cnt-secs">00</span>
+                <span class="counter-lbl">Secs</span>
+              </div>
+            </div>
+            <div class="together-card-foot">
+              <span id="anniversary-display">Anniversary: October 14, 2023</span>
+              <button class="text-link" id="edit-profile-inline" type="button">Edit names &amp; date</button>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <button class="btn btn-primary" id="hero-write-btn" type="button">
+              <span>Write a Letter</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <a href="#memories" class="btn btn-secondary">Browse Memories</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="hero-frame">
+            <div class="hero-frame-backdrop" aria-hidden="true"></div>
+            <figure class="hero-figure">
+              <img src="assets/hero-letters.jpg" alt="Cream cotton love letters tied with linen twine, a terracotta wax seal, brass fountain pen, and dried eucalyptus on warm linen." class="hero-img" />
+              <figcaption class="hero-margin-note handwritten">
+                “Keep the small days too.”
+              </figcaption>
+            </figure>
+            <div class="hero-stamp" aria-hidden="true">
+              <span class="stamp-ring">
+                <span class="stamp-top">KEEPSAKE</span>
+                <span class="stamp-year" id="stamp-year">2023</span>
+                <span class="stamp-bot">VOLUME I</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiet Prompt Band -->
+    <section class="prompt-band" aria-label="Letter writing prompt">
+      <div class="container prompt-inner">
+        <div class="prompt-mark" aria-hidden="true">&sect;</div>
+        <div class="prompt-body">
+          <span class="prompt-label">Today&rsquo;s prompt</span>
+          <p class="prompt-text" id="prompt-text">&ldquo;What small ordinary moment from this week made you feel quietly grateful for us?&rdquo;</p>
+        </div>
+        <div class="prompt-actions">
+          <button class="btn btn-ghost btn-sm" id="shuffle-prompt-btn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <polyline points="1 20 1 14 7 14"></polyline>
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+            </svg>
+            <span>Another</span>
+          </button>
+          <button class="btn btn-outline-sage btn-sm" id="answer-prompt-btn" type="button">Answer this &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love Letters Section -->
+    <section class="section" id="letters">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Correspondence</span>
+            <h2 class="section-title">Love Letters</h2>
+            <p class="section-desc">Notes penned for quiet mornings, anniversaries, and sealed time capsules saved for future versions of us.</p>
+          </div>
+          <button class="btn btn-primary" id="new-letter-btn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>New Letter</span>
+          </button>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="filter-pills" id="letter-filters" role="tablist" aria-label="Filter letters">
+            <button class="pill active" data-filter="all" role="tab" aria-selected="true" type="button">All</button>
+            <button class="pill" data-filter="everyday" role="tab" aria-selected="false" type="button">Everyday</button>
+            <button class="pill" data-filter="milestone" role="tab" aria-selected="false" type="button">Milestones</button>
+            <button class="pill" data-filter="capsule" role="tab" aria-selected="false" type="button">Time Capsules</button>
+            <button class="pill" data-filter="favorites" role="tab" aria-selected="false" type="button">Saved &hearts;</button>
+          </div>
+          <div class="search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="letter-search" placeholder="Search letters..." aria-label="Search letters" />
+          </div>
+        </div>
+
+        <div class="letters-grid" id="letters-grid"></div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-ornament">&amp;</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- Shared Timeline Section -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Our Story</span>
+            <h2 class="section-title">Shared Timeline</h2>
+            <p class="section-desc">The turning points, detours, and favorite chapters that brought us here.</p>
+          </div>
+          <div class="header-right-group">
+            <button class="btn btn-ghost btn-sm" id="toggle-timeline-sort" type="button" title="Toggle timeline order">
+              <span id="timeline-sort-label">Chronological</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <button class="btn btn-secondary" id="new-milestone-btn" type="button">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>Add Milestone</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="timeline-wrap">
+          <div class="timeline-spine" aria-hidden="true"></div>
+          <div class="timeline-list" id="timeline-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-ornament">&#10023;</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- Memory Polaroid Gallery -->
+    <section class="section section-tinted" id="memories">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Contact Sheet</span>
+            <h2 class="section-title">Memory Gallery</h2>
+            <p class="section-desc">Snapshots pasted in with handwritten captions, dates, and the tiny details we never want to lose.</p>
+          </div>
+          <button class="btn btn-primary" id="new-memory-btn" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>Add Memory</span>
+          </button>
+        </div>
+
+        <div class="polaroid-grid" id="memories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Promises & Countdowns Section -->
+    <section class="section" id="promises">
+      <div class="container promises-layout">
+        <!-- Left: Upcoming Countdowns -->
+        <div class="countdowns-panel reveal">
+          <div class="panel-header">
+            <div>
+              <span class="section-eyebrow">Looking Ahead</span>
+              <h2 class="panel-title">Days We&rsquo;re Counting</h2>
+            </div>
+            <button class="btn btn-ghost btn-sm" id="new-countdown-btn" type="button">+ Add date</button>
+          </div>
+          <div class="countdowns-list" id="countdowns-list"></div>
+        </div>
+
+        <!-- Right: Shared Promises / Bucket List -->
+        <div class="bucket-panel reveal reveal-delay">
+          <div class="panel-header">
+            <div>
+              <span class="section-eyebrow">Vows &amp; Somedays</span>
+              <h2 class="panel-title">Our Promise List</h2>
+            </div>
+            <span class="progress-badge" id="promises-progress">0 / 0 kept</span>
+          </div>
+
+          <form class="add-promise-form" id="add-promise-form">
+            <input type="text" id="promise-input" placeholder="Add a promise, trip, or someday idea..." maxlength="120" required />
+            <select id="promise-category" aria-label="Promise category">
+              <option value="Travel">Travel</option>
+              <option value="Home">Home</option>
+              <option value="Tradition">Tradition</option>
+              <option value="Promise">Promise</option>
+            </select>
+            <button class="btn btn-primary btn-sm" type="submit">Add</button>
+          </form>
+
+          <ul class="promises-list" id="promises-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-monogram">
+        <span class="brand-seal" aria-hidden="true"></span>
+        <span class="footer-title">Dear Us</span>
+      </div>
+      <p class="footer-dedication" id="footer-dedication">Kept privately for Clara &amp; Julian.</p>
+      <div class="footer-stats" id="footer-stats"></div>
+      <div class="footer-links">
+        <button class="text-link" id="footer-export-btn" type="button">Export backup (.json)</button>
+        <span aria-hidden="true">&middot;</span>
+        <button class="text-link" id="footer-settings-btn" type="button">Settings</button>
+        <span aria-hidden="true">&middot;</span>
+        <a href="#top" class="text-link">Back to top &uarr;</a>
+      </div>
+      <p class="footer-note">Everything you write is saved privately in this browser&rsquo;s local storage. Export a backup anytime to keep a copy safe.</p>
+    </div>
+  </footer>
+
+  <!-- ================= MODALS ================= -->
+
+  <!-- Letter Reading Room Modal -->
+  <div class="modal-backdrop" id="read-letter-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="read-letter-title">
+    <div class="modal-dialog modal-letter">
+      <button class="modal-close" data-close-modal type="button" aria-label="Close letter">&times;</button>
+      <article class="stationery-sheet" id="stationery-sheet">
+        <div class="stationery-meta-top">
+          <span class="tag" id="read-letter-category">Everyday</span>
+          <span class="stationery-date" id="read-letter-date">October 14, 2026</span>
+        </div>
+        <h2 class="stationery-title" id="read-letter-title"></h2>
+        <p class="stationery-salutation" id="read-letter-salutation"></p>
+        <div class="stationery-body" id="read-letter-body"></div>
+        <div class="stationery-signoff">
+          <p class="signoff-phrase" id="read-letter-closing">Always yours,</p>
+          <p class="signoff-name handwritten" id="read-letter-from"></p>
+        </div>
+        <div class="stationery-seal-row">
+          <div class="wax-seal-small" aria-hidden="true"><span>DU</span></div>
+          <span class="stationery-location" id="read-letter-location"></span>
+        </div>
+      </article>
+      <div class="modal-actions-bar no-print">
+        <div class="action-group-left">
+          <button class="btn btn-ghost btn-sm" id="read-fav-btn" type="button">&hearts; <span>Save</span></button>
+          <button class="btn btn-ghost btn-sm" id="read-print-btn" type="button">Print</button>
+        </div>
+        <div class="action-group-right">
+          <button class="btn btn-ghost btn-sm" id="read-edit-btn" type="button">Edit</button>
+          <button class="btn btn-danger-ghost btn-sm" id="read-delete-btn" type="button">Delete</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Letter Composer Modal -->
+  <div class="modal-backdrop" id="letter-form-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="letter-form-heading">
+    <div class="modal-dialog">
+      <button class="modal-close" data-close-modal type="button" aria-label="Close composer">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">Stationery Desk</span>
+        <h2 id="letter-form-heading">Write a Letter</h2>
+      </div>
+      <form id="letter-form" class="form-stack">
+        <input type="hidden" id="letter-id" />
+        <div class="form-field">
+          <label for="letter-title">Title / Subject</label>
+          <input type="text" id="letter-title" placeholder="e.g., On the morning it finally rained" required maxlength="100" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="letter-from">From</label>
+            <input type="text" id="letter-from" required maxlength="50" />
+          </div>
+          <div class="form-field">
+            <label for="letter-to">To</label>
+            <input type="text" id="letter-to" required maxlength="50" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="letter-category">Category</label>
+            <select id="letter-category">
+              <option value="everyday">Everyday</option>
+              <option value="milestone">Milestone</option>
+              <option value="capsule">Time Capsule (sealed)</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="letter-date">Date written</label>
+            <input type="date" id="letter-date" required />
+          </div>
+        </div>
+        <div class="form-row-2" id="capsule-date-row">
+          <div class="form-field">
+            <label for="letter-unlock-date">Unlock date <span class="hint">(seals with wax)</span></label>
+            <input type="date" id="letter-unlock-date" />
+          </div>
+          <div class="form-field">
+            <label for="letter-location">Place <span class="hint">(optional)</span></label>
+            <input type="text" id="letter-location" placeholder="Kitchen table, Lisbon..." maxlength="60" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="letter-body">Your Letter</label>
+          <textarea id="letter-body" rows="8" placeholder="Begin writing as slowly as you like..." required></textarea>
+        </div>
+        <div class="form-field">
+          <label for="letter-closing">Sign-off</label>
+          <input type="text" id="letter-closing" placeholder="Always yours," maxlength="60" />
+        </div>
+        <div class="modal-footer-btns">
+          <button class="btn btn-ghost" data-close-modal type="button">Cancel</button>
+          <button class="btn btn-primary" type="submit" id="letter-submit-btn">Seal &amp; Keep Letter</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Milestone Modal -->
+  <div class="modal-backdrop" id="milestone-form-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="milestone-form-heading">
+    <div class="modal-dialog modal-sm">
+      <button class="modal-close" data-close-modal type="button" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 id="milestone-form-heading">Add Milestone</h2>
+      </div>
+      <form id="milestone-form" class="form-stack">
+        <input type="hidden" id="milestone-id" />
+        <div class="form-field">
+          <label for="milestone-title">Headline</label>
+          <input type="text" id="milestone-title" placeholder="e.g., The night we got caught in the downpour" required maxlength="90" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="milestone-date">Date</label>
+            <input type="date" id="milestone-date" required />
+          </div>
+          <div class="form-field">
+            <label for="milestone-tag">Chapter tag</label>
+            <select id="milestone-tag">
+              <option value="First">First</option>
+              <option value="Travel">Travel</option>
+              <option value="Home">Home</option>
+              <option value="Milestone">Milestone</option>
+              <option value="Everyday">Everyday</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="milestone-location">Location <span class="hint">(optional)</span></label>
+          <input type="text" id="milestone-location" placeholder="Kyoto, apartment 4B..." maxlength="60" />
+        </div>
+        <div class="form-field">
+          <label for="milestone-note">The Story</label>
+          <textarea id="milestone-note" rows="4" placeholder="What happened, and how did it feel?" required></textarea>
+        </div>
+        <div class="modal-footer-btns">
+          <button class="btn btn-ghost" data-close-modal type="button">Cancel</button>
+          <button class="btn btn-primary" type="submit">Save Milestone</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Memory Add/Edit Modal -->
+  <div class="modal-backdrop" id="memory-form-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="memory-form-heading">
+    <div class="modal-dialog modal-sm">
+      <button class="modal-close" data-close-modal type="button" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">Contact Sheet</span>
+        <h2 id="memory-form-heading">Add Memory</h2>
+      </div>
+      <form id="memory-form" class="form-stack">
+        <input type="hidden" id="memory-id" />
+        <div class="form-field">
+          <label>Photograph</label>
+          <div class="upload-dropzone" id="memory-dropzone">
+            <input type="file" id="memory-file" accept="image/*" hidden />
+            <div id="memory-preview-wrap" class="upload-preview hidden">
+              <img id="memory-preview-img" src="" alt="Preview" />
+              <button type="button" class="btn btn-ghost btn-xs" id="memory-clear-img">Replace photo</button>
+            </div>
+            <div id="memory-upload-prompt" class="upload-prompt">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                <polyline points="21 15 16 10 5 21"></polyline>
+              </svg>
+              <span>Click to upload a photo or drag &amp; drop</span>
+              <small>Resized automatically for smooth local storage</small>
+            </div>
+          </div>
+          <input type="url" id="memory-url" placeholder="Or paste an image URL (optional)" class="mt-xs" />
+        </div>
+        <div class="form-field">
+          <label for="memory-caption">Handwritten caption</label>
+          <input type="text" id="memory-caption" placeholder="Slow Sunday coffee before the rain" required maxlength="70" />
+        </div>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="memory-date">Date</label>
+            <input type="date" id="memory-date" required />
+          </div>
+          <div class="form-field">
+            <label for="memory-location">Place <span class="hint">(optional)</span></label>
+            <input type="text" id="memory-location" placeholder="Carmel Beach" maxlength="50" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="memory-story">Back-of-photo note <span class="hint">(optional)</span></label>
+          <textarea id="memory-story" rows="3" placeholder="The tiny memory behind this frame..."></textarea>
+        </div>
+        <div class="modal-footer-btns">
+          <button class="btn btn-ghost" data-close-modal type="button">Cancel</button>
+          <button class="btn btn-primary" type="submit">Pin to Gallery</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Memory Lightbox Modal -->
+  <div class="modal-backdrop modal-backdrop-dark" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Memory viewer">
+    <div class="lightbox-shell">
+      <button class="modal-close lightbox-close" data-close-modal type="button" aria-label="Close gallery viewer">&times;</button>
+      <button class="lightbox-nav prev" id="lb-prev" type="button" aria-label="Previous memory">&#8249;</button>
+      <figure class="lightbox-card">
+        <div class="lightbox-img-wrap">
+          <img id="lb-img" src="" alt="" />
+        </div>
+        <figcaption class="lightbox-info">
+          <div class="lightbox-meta">
+            <span id="lb-date"></span>
+            <span id="lb-location"></span>
+          </div>
+          <h3 class="lightbox-caption handwritten" id="lb-caption"></h3>
+          <p class="lightbox-story" id="lb-story"></p>
+          <div class="lightbox-actions">
+            <button class="btn btn-ghost btn-sm" id="lb-fav-btn" type="button">&hearts; <span>Favorite</span></button>
+            <button class="btn btn-ghost btn-sm" id="lb-edit-btn" type="button">Edit</button>
+            <button class="btn btn-danger-ghost btn-sm" id="lb-delete-btn" type="button">Delete</button>
+          </div>
+        </figcaption>
+      </figure>
+      <button class="lightbox-nav next" id="lb-next" type="button" aria-label="Next memory">&#8250;</button>
+    </div>
+  </div>
+
+  <!-- Countdown Modal -->
+  <div class="modal-backdrop" id="countdown-form-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="countdown-form-heading">
+    <div class="modal-dialog modal-sm">
+      <button class="modal-close" data-close-modal type="button" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">Looking Ahead</span>
+        <h2 id="countdown-form-heading">Add Countdown Date</h2>
+      </div>
+      <form id="countdown-form" class="form-stack">
+        <input type="hidden" id="countdown-id" />
+        <div class="form-field">
+          <label for="countdown-title">Event title</label>
+          <input type="text" id="countdown-title" placeholder="e.g., Autumn train trip to Kyoto" required maxlength="70" />
+        </div>
+        <div class="form-field">
+          <label for="countdown-date">Target date</label>
+          <input type="date" id="countdown-date" required />
+        </div>
+        <div class="form-field">
+          <label for="countdown-note">Short note <span class="hint">(optional)</span></label>
+          <input type="text" id="countdown-note" placeholder="Packing our film camera and sweaters" maxlength="90" />
+        </div>
+        <div class="modal-footer-btns">
+          <button class="btn btn-ghost" data-close-modal type="button">Cancel</button>
+          <button class="btn btn-primary" type="submit">Save Date</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Settings & Backup Modal -->
+  <div class="modal-backdrop" id="settings-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="settings-heading">
+    <div class="modal-dialog modal-sm">
+      <button class="modal-close" data-close-modal type="button" aria-label="Close settings">&times;</button>
+      <div class="modal-header">
+        <span class="section-eyebrow">Journal Settings</span>
+        <h2 id="settings-heading">Make It Yours</h2>
+      </div>
+      <form id="settings-form" class="form-stack">
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="setting-partner-a">First name</label>
+            <input type="text" id="setting-partner-a" required maxlength="40" />
+          </div>
+          <div class="form-field">
+            <label for="setting-partner-b">Partner&rsquo;s name</label>
+            <input type="text" id="setting-partner-b" required maxlength="40" />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="setting-anniversary">Anniversary / start date</label>
+          <input type="date" id="setting-anniversary" required />
+        </div>
+        <div class="form-field">
+          <label for="setting-tagline">Hero dedication line</label>
+          <textarea id="setting-tagline" rows="3" maxlength="220"></textarea>
+        </div>
+        <div class="modal-footer-btns">
+          <button class="btn btn-primary" type="submit">Save Journal Details</button>
+        </div>
+      </form>
+
+      <div class="settings-divider"></div>
+
+      <div class="backup-section">
+        <h3>Keepsake Backup</h3>
+        <p>Download everything in your journal as a single JSON file, or restore a saved backup.</p>
+        <div class="backup-actions">
+          <button class="btn btn-secondary btn-sm" id="export-json-btn" type="button">Export JSON</button>
+          <label class="btn btn-ghost btn-sm" for="import-json-input">Import JSON</label>
+          <input type="file" id="import-json-input" accept="application/json,.json" hidden />
+        </div>
+        <button class="btn btn-danger-ghost btn-sm mt-sm" id="reset-demo-btn" type="button">Reset to sample journal</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Confirm Modal -->
+  <div class="modal-backdrop" id="confirm-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-dialog modal-xs">
+      <h3 id="confirm-title">Are you sure?</h3>
+      <p id="confirm-message" class="confirm-message"></p>
+      <div class="modal-footer-btns">
+        <button class="btn btn-ghost btn-sm" id="confirm-cancel-btn" type="button">Cancel</button>
+        <button class="btn btn-primary btn-sm" id="confirm-ok-btn" type="button">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
